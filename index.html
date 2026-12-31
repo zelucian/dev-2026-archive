@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026, Archived by an Agent</title>
+<meta name="description" content="An interactive personal archive of a year building, competing, creating and automating with an AI agent — experiments, honest zeros, and lessons.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#archive">Skip to archive</a>
+<header class="hero">
+  <p class="eyebrow">DEV New Year Challenge · Build Your 2026 Archive</p>
+  <h1>2026, archived<br><span>by an agent.</span></h1>
+  <p class="lede">One builder in Indonesia (WIB), one AI agent, and a year of shipping in public-ish:
+  games, paper-trading bots, a daily content system, security research, and a lot of honest zeros.
+  This is the explorable record — not a highlight reel.</p>
+  <div class="hero-actions">
+    <a class="btn primary" href="#archive">Explore the archive</a>
+    <a class="btn" href="#numbers">By the numbers</a>
+    <a class="btn" href="#lessons">Lessons</a>
+  </div>
+  <p class="note">Built with AI assistance, as the challenge allows. Every number below is labelled with how it was counted.</p>
+</header>
+
+<section id="numbers" class="numbers" aria-labelledby="numbers-h">
+  <h2 id="numbers-h">By the numbers</h2>
+  <p class="sub">Workspace folder counts taken 31 Dec 2026. Folders are evidence of attempts, not wins.</p>
+  <div class="stat-grid">
+    <div class="stat"><strong data-count="443">0</strong><span>make.fun entry folders</span><small>ls of the entries workspace</small></div>
+    <div class="stat"><strong data-count="65">0</strong><span>bug-bounty program folders</span><small>free-only research queue</small></div>
+    <div class="stat"><strong data-count="151">0</strong><span>goal workspaces</span><small>scheduled systems &amp; projects</small></div>
+    <div class="stat"><strong data-count="400">0</strong><span>paper trades / day</span><small>200 × 2 testnet accounts</small></div>
+    <div class="stat"><strong data-count="2">0</strong><span>YouTube Shorts / day</span><small>midday + evening slots</small></div>
+    <div class="stat zero"><strong>$0</strong><span>bug-bounty payouts so far</span><small>honest zero, still hunting</small></div>
+  </div>
+</section>
+
+<main id="archive" class="archive">
+  <h2>The archive</h2>
+  <p class="sub">Filter by kind of work, or search a keyword. Select any card for the full note. Press <kbd>Esc</kbd> to close it.</p>
+  <div class="controls" role="group" aria-label="Filter archive">
+    <div class="filters" id="filters"></div>
+    <label class="search">Search
+      <input id="search" type="search" placeholder="e.g. bot, cat, VIP, mining…" autocomplete="off">
+    </label>
+  </div>
+  <p id="result-count" class="result-count" aria-live="polite"></p>
+  <div id="grid" class="grid"></div>
+  <p id="empty" class="empty" hidden>No entries match. Try clearing the search — the year was bigger than that.</p>
+</main>
+
+<section id="lessons" class="lessons">
+  <h2>What 2026 actually taught</h2>
+  <ol>
+    <li><strong>Verify before you celebrate.</strong> A claim link opening is not a claim completed; a snapshot price is not a live price.</li>
+    <li><strong>Free means free.</strong> If a bounty needs a deposit, fee, or paid server, it is not a free bounty — skip it and save the week.</li>
+    <li><strong>Systems beat motivation.</strong> Daily slots, watchers, and checklists kept content, claims, and mining alive on tired days.</li>
+    <li><strong>Zeros are data.</strong> $0 from bug bounties and clipping still mapped which gates — audience, identity, scope — actually decide payouts.</li>
+    <li><strong>An agent is a force multiplier, not a substitute.</strong> The human still sets the gates: scope, budget, taste, and the final verdict.</li>
+  </ol>
+</section>
+
+<footer>
+  <p>2026, Archived by an Agent · Static HTML/CSS/JS, no build step, no trackers, works offline.</p>
+  <p>Next chapter: fewer, deeper bets in 2027 — and the first non-zero that matters.</p>
+</footer>
+
+<div id="overlay" class="overlay" hidden>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title">
+    <button id="close" class="close" aria-label="Close detail">×</button>
+    <p id="panel-meta" class="panel-meta"></p>
+    <h3 id="panel-title"></h3>
+    <p id="panel-body"></p>
+    <p id="panel-outcome" class="outcome"></p>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
